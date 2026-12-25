@@ -1,0 +1,49 @@
+Content licence — Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 The Ayutthaya 3D Project contributors
+
+This file covers original creative content of the project. It does NOT cover third-party photographs, audio, fonts or libraries.
+
+## 1. Original content licensed under CC BY-NC-SA 4.0
+
+The following original material is licensed under CC BY-NC-SA 4.0:
+
+- the Thai narrative text, poems/กลอนสุภาพ stanzas, captions, labels and UI copy in data/*.ts and components/;
+- the original procedural 3D scene content (models, geometry, materials, scene compositions, camera definitions and lighting/atmosphere design in scene/);
+- original 3D renders made by this project;
+- the research and design documents in docs/ (research notes, architecture and design notes);
+- original interface and graphic design content.
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format;
+- Adapt — remix, transform, and build upon the material.
+
+Under the following terms:
+- Attribution — You must give appropriate credit ("Ayutthaya 3D Project contributors — unofficial educational project"), provide a link to the licence, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+- NonCommercial — You may not use the material for commercial purposes.
+- ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same licence as the original.
+- No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the licence permits.
+
+Licence text: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+
+The copyright holders remain free to grant separate commercial permissions; open a GitHub issue on the project repository to discuss.
+
+## 2. Source code — MIT
+
+Software source code (app/, components/, lib/, scene TypeScript logic and configuration) is licensed separately under the MIT License; see LICENSE. Where a file contains both code and creative content, the code may be used under MIT and the creative content under CC BY-NC-SA 4.0.
+
+## 3. Third-party material excluded from this licence
+
+The following are third-party works and are not licensed under this file. They keep their own licences or rights:
+
+- Photographs in public/photos/. Some are Wikimedia Commons / public-domain images under CC BY-SA 2.0/3.0/4.0 or public domain; one is NASA public domain; others are credited to official or third-party organizations and remain all rights reserved, included only for non-commercial educational/commentary display with credit.
+- Music/audio in public/audio/ (see CREDITS.md).
+- Fonts and third-party libraries (see CREDITS.md and each package licence).
+- Quoted facts, documents and external sources referenced in research notes.
+
+See CREDITS.md and docs/IMAGE_SOURCES.md for the full attribution and status of each image. The CC BY-NC-SA 4.0 licence above does not override third-party terms. When reusing a combined work, comply with both this licence (for original content) and the third-party terms (for third-party files).
+
+## 4. No warranty and unofficial status
+
+This is an unofficial educational project, provided "as is" without warranty of any kind. It is not affiliated with or endorsed by any temple, government department, university or official body. Historical content is simplified and some visual reconstructions are interpretive.
